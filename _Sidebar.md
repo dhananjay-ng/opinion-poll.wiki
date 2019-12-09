@@ -1,8 +1,8 @@
-ul>
-  <li>Top level page
+<ul>
+  <li>**Components**
     <ul>
-      <li>Sub-page</li>
-      <li>Sub-page two</li>
+      <li>**Registration**</li>
+      <li>**Login**</li>
     </ul>
   </li>
 </ul>
