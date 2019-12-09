@@ -1,8 +1,8 @@
 <ul>
-  <li>**Components**
+  <li><b>Components</b>
     <ul>
-      <li>**Registration**</li>
-      <li>**Login**</li>
+      <li><b>Registration**</li>
+      <li><b>Login**</li>
     </ul>
   </li>
 </ul>
